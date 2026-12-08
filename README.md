@@ -1,5 +1,3 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type-waving&color=ff91a4&height=120&section=header"/>
-
 
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=300&size=50&duration=4000&pause=1000&color=F73D9F&center=true&vCenter=true&random=false&width=1000&lines=Hello%2C+my+name+is+Natiely;I'm+28+years+old;I'm+a+Software+Developer;I'm+from+Brazil;welcome%3A)](https://git.io/typing-svg)
@@ -9,9 +7,15 @@
 
 <div align="center">
 
+# Hi, I'm Natiely ♡
 
-### Sejam bem-vindos ao meu perfil! 😄💻
+### Full-stack developer · Creative ideas, thoughtful experiences ✨
 
+I'm based in São Paulo, Brazil, and studying Systems Analysis and Development at Senac. I love building digital products from the idea and visual design to the code that makes everything work.
+
+Music, creativity, and communities inspire a lot of what I make.
+
+</div>
 
 <div align="center" >
    
@@ -19,32 +23,41 @@
 
 </div>
 
-### Um pouco sobre mim ✨
+## A little about me 🌷
 
-🎓 Estudante dedicada e curiosa por novas áreas de tecnologia.
-
-💬 Aberta para colaborações e projetos que envolvam aprendizado mútuo.
-
-🔍 Explorando diferentes ferramentas e linguagens.
-
-🌱 Sempre aberta a aprender coisas novas e colaborar com projetos empolgantes!
-
-🎯 Focada em adquirir novas habilidades e fazer a diferença no mundo da tecnologia.
-
-
-### Vamos nos conectar? 🌐
-
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/natiely-alves-8b231a275/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/naah_dev/)
-
-Obrigada por visitar meu perfil! Fique à vontade para explorar meus projetos e, se quiser, me mande uma mensagem. Vamos aprender e crescer juntos! 😄
-
-
-![Natiely GitHub stats](https://github-readme-stats.vercel.app/api?username=NaahSchmitt&show_icons=true&theme=tokyonight)
+- 💡 I'm part of **AdaptaMidia**, a startup exploring AI-powered digital advertising.
+- 🤝 I'm a **volunteer at NodeBR**, a Brazilian tech community.
+- 🎨 I enjoy combining development, design, and user experience.
+- 🎵 I especially love creating projects that give music fans new ways to connect and participate.
+- ✨ I like taking an idea from its first sketch to a real experience people can use.
 
 
 
-### 🚀 Skills
+<div align="center">
+Let's connect 💌
+
+<br>
+<br>
+<br>
+
+  [![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/natiely-alves-8b231a275/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/naah_schmitt/)
+
+
+</div>
+
+
+<div align="center">
+
+Thanks for visiting! ♡
+
+
+</div>
+<br>
+
+
+<div align="center">
+ 🚀 Skills
 <div style="display: inline_block"> <br/>
 <img align="center" alt="html5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
 <img align="center" alt="html5" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"> 
@@ -57,6 +70,9 @@ Obrigada por visitar meu perfil! Fique à vontade para explorar meus projetos e,
 <img align="center" alt="html5" src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white  "/>
 <img align="center" alt="html5" src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white  "/> 
 <img align="center" alt="html5" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB  "/> 
+
+
+</div> 
 
 <br> 
 <br>
